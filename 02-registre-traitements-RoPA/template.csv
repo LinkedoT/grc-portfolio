@@ -1,0 +1,11 @@
+ID,Traitement,Finalité,Catégories de personnes,Catégories de données,Base légale,Destinataires,Durée de conservation,Mesures de sécurité,Risque associé (RSK)
+TRT-001,Réception d'une réclamation,Traiter la demande du client,Clients,Identité + coordonnées + objet,Contrat,Service client interne,3 ans après clôture,Accès restreint + journalisation,RSK-001
+TRT-002,Vérification d'identité,Éviter l'usurpation,Clients,Piece d'identité (ou avatar),Obligation légale,Service client + DPO,30 jours après vérification,Chiffrement + masquage,RSK-002
+TRT-003,,,,,,,,,
+TRT-004,,,,,,,,,
+TRT-005,,,,,,,,,
+TRT-006,,,,,,,,,
+TRT-007,,,,,,,,,
+TRT-008,,,,,,,,,
+TRT-009,,,,,,,,,
+TRT-010,,,,,,,,,

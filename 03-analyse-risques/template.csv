@@ -1,0 +1,11 @@
+ID,Actif,Menace,Cause,Probabilité (1-4),Impact (1-4),Score,Niveau,Contrôle ISO 27001 existant,Contrôle à ajouter,Responsable (rôle),Échéance,Commentaire
+RSK-001,Données de réclamation,Divulgation à un tiers non autorisé,Erreur d'envoi de courriel,2,3,6,Moyen,A.5.15 contrôle d'accès,Vérification destinataire avant envoi,Chef de service,2026-12-31,
+RSK-002,Identité client,Usurpation lors d'une réclamation,Phishing / vishing,3,4,12,Élevé,A.5.16 authentification,Double facteur + question de contrôle,Responsable conformité,2026-10-31,Tiré du vécu support telecom
+RSK-003,,,,,,,,,,,,
+RSK-004,,,,,,,,,,,,
+RSK-005,,,,,,,,,,,,
+RSK-006,,,,,,,,,,,,
+RSK-007,,,,,,,,,,,,
+RSK-008,,,,,,,,,,,,
+RSK-009,,,,,,,,,,,,
+RSK-010,,,,,,,,,,,,

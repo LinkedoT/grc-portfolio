@@ -1,0 +1,11 @@
+Employeur (anonymisé),Secteur,Régime réglementaire,Type de données,Exigence clé vécue,Compétence transférable,Niveau de maîtrise,Gap à combler,Action prévue
+« A » — Oney,Crédit renouvelable (banque),DORA + RGPD + LCB-FT,Identité / situation financière,Vérification d'identité et analyse de risque client avant octroi,"Rigueur documentaire, sens du risque, confidentialité",Pratiqué sans le nom, Nommer les articles et les contrôles, Lire le guide DORA + cartographier les contrôles
+« B » — Bell Aliant / SFR,Support technique GSM (télécom),NIS2 + RGPD,Identité abonné / SIM / MFA,Détection des demandes de portabilité ou de changement de titulaire suspectes,"Sens de l'identité, détection de l'ingénierie sociale",Pratiqué sans le nom, Relier au référentiel NIS2, Fiche « SIM swap » dans le livrable 05
+« C » — Zara,Back-office réclamations (retail),RGPD + process interne,Données de réclamation / preuves d'échange,Traçabilité des dossiers et escalade des litiges,"Gestion de cas, preuve, délai, relation client",Pratiqué sans le nom, Formaliser un registre des traitements, Créer le RoPA du livrable 02
+
+NOTE DE SYNTHÈSE
+Trois employeurs, trois secteurs régulés, un même fil conducteur : l'identité, la preuve et le délai.
+Je vérifiais qui était le client, je gardais une trace de ce qui s'était passé, et je respectais une procédure.
+C'est exactement le socle d'un système de management de la sécurité (ISO 27001), appliqué sans le nom.
+Mon travail aujourd'hui consiste à nommer ces réflexes, les documenter et les relier aux textes.
+Valeur ajoutée : je comprends l'humain et le process avant la règle — l'inverse d'un parcours purement technique.
