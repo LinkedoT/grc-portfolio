@@ -1,6 +1,0 @@
-event_id,timestamp_utc,identity_id,application,source_label,device_label,event,result,mfa
-EVT-001,2026-11-18T08:02:00Z,USR-014,Portail-Tickets,LAB-NET-A,DEVICE-A,Sign-in,Success,Approved
-EVT-002,2026-11-18T08:17:00Z,USR-014,Portail-Tickets,LAB-NET-B,DEVICE-UNKNOWN,Sign-in,Failure,Not-reached
-EVT-003,2026-11-18T08:18:00Z,USR-014,Portail-Tickets,LAB-NET-B,DEVICE-UNKNOWN,Sign-in,Failure,Not-reached
-EVT-004,2026-11-18T08:24:00Z,USR-014,Portail-Tickets,LAB-NET-B,DEVICE-UNKNOWN,Sign-in,Success,Approved
-EVT-005,2026-11-18T08:31:00Z,USR-014,Portail-Tickets,LAB-NET-B,DEVICE-UNKNOWN,Session,Revoked-LAB,Not-applicable

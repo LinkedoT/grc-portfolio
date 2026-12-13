@@ -1,4 +1,0 @@
-ID fictif,Service fictif,Application,Rôle attribué,Permission,Valideur (rôle),Décision,Motif,Action de suivi,Responsable,Échéance
-USR-001,Service client,Portail tickets,Agent,Consulter / modifier ses tickets,Manager service client,Maintenir,Accès requis au poste,,,
-USR-002,Finance,Portail finance,Analyste,Lecture dossiers assignés,Manager finance,À investiguer,Inactivité simulée à confirmer,,,
-USR-003,TI,Annuaire labo,Admin test,Administration du bac à sable,Responsable TI,Modifier,Accès privilégié temporaire à réduire,,,

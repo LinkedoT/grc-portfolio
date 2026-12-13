@@ -1,6 +1,0 @@
-ID contrôle,Contrôle IAM,Exigence / risque,Propriétaire (rôle),Fréquence,Preuve attendue,Indicateur,Écart observé dans le cas fictif,Action proposée,Référence à vérifier
-CTL-IAM-01,Approbation préalable des accès,Accès non autorisé,Responsable applicatif,À chaque demande,Ticket fictif avec approbation,Taux de demandes avec preuve,,,
-CTL-IAM-02,Revue périodique des accès,Droits obsolètes,Manager métier,Trimestrielle,Compte rendu de revue,Taux de revues terminées,,,
-CTL-IAM-03,Désactivation lors d'un départ,Compte actif après départ,RH + IAM,À chaque départ,Journal de désactivation,Délai médian de désactivation,,,
-CTL-IAM-04,Protection des comptes privilégiés,Abus de privilège,Responsable IAM,Mensuelle,Revue des comptes à privilèges,Nombre de privilèges non justifiés,,,
-CTL-IAM-05,Expiration des accès temporaires,Droit temporaire permanent,Responsable applicatif,Mensuelle,Liste d'accès échus,Accès expirés retirés à temps,,,
