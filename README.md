@@ -16,6 +16,7 @@ Ce dépôt est un **portfolio en construction**. Chaque dossier correspond à un
 | [04](04-plan-conformite-NIS2/README.md) | Plan de conformité NIS2 | `template.md` | À remplir |
 | [05](05-ingenerie-sociale-humain/README.md) | L'humain dans la boucle (ingénierie sociale) | `template.md` | À remplir |
 | [06](06-ai-act-service-client/README.md) | AI Act & service client (bonus) | `template.md` | À remplir |
+| [IAM](iam/README.md) | Parcours pratique IAM | 5 projets guidés + modèles | À réaliser |
 | — | [Certifications](certifications/README.md) | Stack et budget | En cours |
 | — | [Feuille de route 24 semaines](roadmap/PLAN-24-SEMAINES.md) | Planning détaillé | En cours |
 
@@ -61,5 +62,6 @@ Détail complet : [roadmap/PLAN-24-SEMAINES.md](roadmap/PLAN-24-SEMAINES.md)
 - [ ] Certification socle (ISC2 CC / Security+) — en cours
 - [ ] ISO 27001 Foundation / Lead Implementer — à démarrer
 - [ ] Livrables 01 → 06 — à remplir
+- [ ] Projets IAM 01 → 05 — à réaliser
 
 *Portfolio personnel — données d'exemple fictives ou anonymisées. Aucune donnée réelle de client n'est publiée ici.*

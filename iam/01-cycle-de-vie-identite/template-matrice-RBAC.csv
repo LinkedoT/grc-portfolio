@@ -1,0 +1,4 @@
+ID rôle,Rôle fictif,Application fictive,Permission nécessaire,Justification métier,Approbateur (rôle),Type d'accès,Expiration si temporaire,Revue requise
+ROLE-001,Agent service client,Portail de tickets,Lecture et mise à jour des tickets,Traiter les demandes clients,Responsable service client,Standard,,Trimestrielle
+ROLE-002,Analyste finance,Portail finance,Consultation des dossiers assignés,Traiter les dossiers de son périmètre,Responsable finance,Standard,,Trimestrielle
+ROLE-003,Administrateur TI,Annuaire de test,Administration limitée au labo,Maintenir le laboratoire fictif,Responsable TI,Privilégié,2027-01-31,Mensuelle

@@ -2,6 +2,8 @@
 
 > Rythme : 6 à 8 h/semaine · Objectif : passer d'un profil opérationnel à un profil GRC crédible.
 
+> **Option IAM d'abord :** si tu préfères acquérir une base pratique IAM avant la GRC, suis les projets [IAM-01 à IAM-05](../iam/README.md) sur 8 à 12 semaines. Tu peux les substituer aux activités GRC les moins prioritaires pendant cette période, puis reprendre la feuille de route avec l'analyse de risques et ISO 27001. Ne prépare pas deux certifications en parallèle au détriment des exercices.
+
 ## Phase 1 — Poser les fondations (S1 à S6)
 
 | Semaine | Action | Livrable / jalon |
@@ -45,6 +47,14 @@
 - Analyste conformité DORA / NIS2
 - Consultant GRC junior
 - Chargé de risque et contrôle interne (banque / assurance)
+
+### Piste IAM avant GRC
+
+- Support identité / support IAM
+- Gestionnaire ou technicien IAM junior
+- Analyste opérations IAM
+- Gouvernance des identités / revue des accès
+- Contrôle interne IT orienté accès, après acquisition de bases IAM
 
 ## Phrase de positionnement
 
